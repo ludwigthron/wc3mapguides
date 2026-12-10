@@ -1,0 +1,26 @@
+{
+ "version": "7.906 F16",
+ "dev_version": "7.906 F12",
+ "toolkit": "1.1.0",
+ "stats": {
+  "items": 5080,
+  "units": 3782,
+  "abilities": 6660,
+  "recipes": 733,
+  "drop_calls_total": 2749,
+  "drop_calls_parsed": 2701,
+  "items_with_sources": 2816,
+  "job_routes": 724,
+  "digimon_steps": 149,
+  "raid_groups": 49,
+  "act_bosses_found": 13,
+  "placed_units": 3246,
+  "icons": 2443,
+  "texts": 5071,
+  "boxes": 60,
+  "gains": 580,
+  "portals": 135,
+  "towns": 9
+ },
+ "built": "2026-12-10 23:43"
+}

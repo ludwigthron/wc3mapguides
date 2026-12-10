@@ -1,45 +1,38 @@
 <h1>Getting Started</h1>
 <p><b>Cyber RPG</b> is a save/load RPG for up to 11 players, set in a "Cyber" world where dimensions are open and "every possibility exists as data". You play an <i>Otherworlder</i>: you start as a <span data-u="H07E"></span>, change jobs again and again, and work your way from the starting villages to the Demigod and Transcendence realms.</p>
-<p>The map has five job-class lines: <b>Original</b>, <b>Mercenary</b>, <b>Digimon</b>, <b>Anime</b> and <b>Super Hidden</b>. See <a href="#/guide/classes">Job Classes</a>.</p>
-
+<p>The map has five job-class families: <b>Original</b>, <b>Mercenary</b>, <b>Digimon</b>, <b>Anime</b> and <b>Super Hidden</b>. See <a href="#/guide/classes">Job Classes</a>.</p>
 <h2>Your first minutes</h2>
 <ol>
-<li><b>Create a character.</b> First-time players type <code>-New</code> to create a new character. Returning players load a save (see <a href="#/guide/save">Saving</a>).</li>
-<li><b>Read the quest log (F9).</b> It contains the rules, the rank chart, the item grades and the command lists.</li>
-<li><b>Check job-change info.</b> Type <code>-jobchange</code>. As a Novice, this pings the first job-change NPC on your minimap. Some job changes need a minimum amount of <b>Fame</b>, so keep an eye on it.</li>
-<li><b>Do the starting quests</b> in the Village of Beginning (see below). They introduce cards, taming and combining.</li>
-<li><b>Spend your stat points</b> with the stat commands, for example <code>-power 3</code> or <code>-allluck</code>. See <a href="#/guide/stats">Stats</a>.</li>
-<li><b>Save often.</b> Use <code>-save</code>, or turn on <code>-autosave on</code>.</li>
+<li><b>Create a character.</b> First-time players type <code>-New</code>. Returning players load a save (see <a href="#/guide/save">Saving</a>).</li>
+<li><b>Read the quest log (F9).</b> It has the rules, the rank chart, the item grades and the command lists.</li>
+<li><b>Check job-change info.</b> Type <code>-jobchange</code>. As a Novice, this pings the first job-change NPC on your minimap. Some job changes need a minimum amount of <b>Fame</b>.</li>
+<li><b>Do the starting quests</b> in the Starting Village (below). They introduce cards, taming and combining, and each step gives Fame.</li>
+<li><b>Spend your stat points</b>, e.g. <code>-power 3</code> or <code>-allluck</code>. See <a href="#/guide/stats">Stats</a>.</li>
+<li><b>Save often</b> with <code>-save</code>, or turn on <code>-autosave on</code>.</li>
 </ol>
-
 <h2>The starting quest chain</h2>
-<p>The early NPCs walk you through the core systems:</p>
+<p>The early NPCs walk you through the core systems. Each step only works at an <i>exact</i> Fame value (the previous step's reward), so do them in order — the <a href="#/farm/fame">Fame sources</a> list shows the whole chain ("exactly 100", "exactly 200" …).</p>
 <ul>
-<li><b>Healing Feed</b> asks you to kill Black Spiders until you get an <b>Empty Card</b>. You use it to seal a monster into a <b>Card</b> (the card/taming system).</li>
-<li><b>Baby Mr. Cow</b> has you summon the monster from your card. Next, you buy an Empty Water Bottle from Grandpa and fill it with water. He also sells the <span data-i="I09D"></span>.</li>
-<li><b>Camp Chief</b> wants you to craft and equip the <span data-i="I099"></span> from that recipe. Crafting uses <code>-combine</code>. Once you wear the wings, he welcomes you as a person of this continent, and the story begins.</li>
-<li><b>Snow Village Chief</b> asks for 40 Water Spirit fluids, then sends you on toward the <b>Beginner Village</b>.</li>
-<li><b>Beginner Village Chief</b> has a series of hunts: the Goblin Pack Leader's hides, Tarantula Shells, Lilia Marsh's Cursed Dolls, Troll Stoneshoulder's skulls, and Hell Fiend Venom's stingers in the "Demon's Anus" area. Afterwards he points you into the forest toward the <b>Lizardman</b> village on Ciel Island.</li>
+<li><b>Healing Feed</b> — kill Black Spiders until you get an <b>Empty Card</b>, then seal a monster into a <b>Card</b>.</li>
+<li><b>Baby Mr. Cow</b> — summon the monster from your card; buy an Empty Water Bottle from Grandpa and fill it. Grandpa also sells the <span data-i="I09D"></span>.</li>
+<li><b>Camp Chief</b> — craft (<code>-combine</code>) and equip the <span data-i="I099"></span>. He then welcomes you as a person of this continent.</li>
+<li>The chain continues through the Explorer, Mr. Cow, the Priest, the guilds, the Oz Village merchants, Honlin and the Treefolk in Nature Village, the Pure White Monster and the <b>Snow Village Chief</b>, up to 3,300 Fame.</li>
+<li><b>Beginner Village Chief</b> — a series of hunts (Goblin Pack Leader, Tarantula, Lilia Marsh, Troll Stoneshoulder, Hell Fiend Venom), then on to the Lizardman village.</li>
 </ul>
-<div class="note">Every NPC line in the map is searchable in the <a href="#/texts">Text Archive</a>. Filter by speaker, for example "Beginner Village Chief", to read a whole quest chain.</div>
-
+<div class="note">Every NPC line is searchable in the <a href="#/texts">Text Archive</a>. Filter by speaker (e.g. "Beginner Village Chief") to read a whole chain.</div>
 <h2>Getting around</h2>
-<p>The teleport menu lists the main hubs: Oz Village, Village of Enlightenment, Beginner Village, Lizardman Village, Protected Area E2 and Landor Royal Palace. It also lists the guilds (Dark Mage, Hunter, Mecha, Druid, Pure White Monster, Tamer and Puppeteer).</p>
-<p>Useful commands:</p>
+<p>The teleport menu lists the hubs: Starting Village, Oz Village, Nature Village, Village of Enlightenment, Beginner Village, Lizardman Village, Protected Area – E2 and Landor Royal Palace. In the Demigod Realm some buttons need a saved Act progress first. Locations on this site are described relative to these towns plus the <b>Guild Union</b> (the guild NPCs).</p>
 <ul>
-<li><code>-return</code> takes you back to the village.</li>
-<li><code>-where</code> shows where the other players are.</li>
-<li><code>view 50</code> to <code>view 150</code> sets the camera distance. <code>view 150 lock</code> fixes it, and <code>view unlock</code> releases it.</li>
+<li><code>-return</code> takes you back to the village; <code>-where</code> shows the other players.</li>
+<li><code>view 50</code> – <code>view 150</code> sets the camera; <code>view 150 lock</code> fixes it; <code>view unlock</code> releases it.</li>
 </ul>
-<p>Some areas are gated by Fame. A sentry or Gaia stops you with a message such as "[ Fame limit : 40000 or more ]". Protected Zone E2 needs 11,100 Fame.</p>
-<p>The <a href="#/map">World Map</a> shows where every monster and NPC is placed.</p>
-
+<p>Entrances and their requirements are on the <a href="#/portals">Portals</a> page; every placed monster and NPC is on the <a href="#/map">World Map</a>.</p>
 <h2>Things to know early</h2>
 <ul>
-<li><b>Fame</b> is shown in place of Lumber. It gates zones, job changes and boss rewards.</li>
-<li><b>Summon Gauge</b> is shown in place of Food. The default maximum is 10. Once it is full, you cannot summon any more.</li>
-<li><b>Trigger Damage</b> is the main damage stat. Most skills deal trigger damage, and many bonuses increase it or reduce the trigger damage you take.</li>
-<li><b>AFK points</b> rise by 1 every time you level up. At 200, your hero is removed. Type <code>notafk</code> to reset them.</li>
-<li><b>Storage.</b> Press <kbd>ESC</kbd> (or use the Command Control skill of the bag) to summon your storage. The storage zone has its own shops.</li>
-<li>Press <kbd>F1</kbd> to use all commands as skills from inside your unit.</li>
+<li><b>Fame</b> replaces Lumber. It gates zones, job changes and boss rewards.</li>
+<li><b>Summon Gauge</b> replaces Food (default max 10).</li>
+<li><b>Trigger Damage</b> is the main damage stat (skill damage).</li>
+<li><b>AFK points</b> rise by 1 per level-up; at 200 your hero is removed. Type <code>notafk</code>.</li>
+<li><b>Storage</b> — press <kbd>ESC</kbd> (or the bag's Command Control skill). Boss rewards arrive in the <b>Storage zone</b> at your start location.</li>
+<li>Press <kbd>F1</kbd> to use all commands as skills.</li>
 </ul>

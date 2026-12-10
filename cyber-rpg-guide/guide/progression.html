@@ -1,41 +1,19 @@
 <h1>Realms, Acts &amp; Progression</h1>
-<p>Progress in Cyber RPG happens on two axes. Your <b>hero</b> levels up and changes jobs. Your <b>world</b> moves through Acts and Realms. The world progress is saved with your character.</p>
-
+<p>Progress happens on two axes: your <b>hero</b> levels up and changes jobs; your <b>world</b> moves through Acts and Realms (saved with your character).</p>
 <h2>The three Realms</h2>
 <table>
 <tr><th>Realm</th><th>How to unlock</th><th>What changes</th></tr>
-<tr><td><b>Normal Realm</b></td><td>Default.</td><td>Acts 1–13 with their Act bosses, the field zones and the Dimension raid bosses.</td></tr>
-<tr><td><b>Demigod Realm</b></td><td>Clear the Normal Realm, <i>or</i> have 130 Season Points (Rank 60).</td><td>New hunting grounds, NPCs and stronger Act bosses. Field monsters are swapped for "TX" variants. Clearing an Act gives Fame. Demigod-class heroes gain <b>Demigod Power</b>.</td></tr>
-<tr><td><b>Transcendence Realm</b></td><td>Defeat <b>THE GOD</b> of the Demigod Realm with 600,000 Fame, <i>and</i> meet the Demigod condition.</td><td>"The collapsed dimension has opened." Every monster gets the Transcendence Imprint: it takes ×0.05 damage and deals ×5 damage. Act bosses, Dimension bosses and Memory Monsters become Transcendent entities.</td></tr>
+<tr><td><b>Normal Realm</b></td><td>Default.</td><td>Acts 1–13 with their Act bosses, field zones and Dimension raid bosses.</td></tr>
+<tr><td><b>Demigod Realm</b></td><td>Clear the Normal Realm, <i>or</i> have 130 Season Points.</td><td>New hunting grounds and NPCs, stronger Act bosses, "TX" field monsters. First Act clears give Fame. Demigod-class heroes gain <b>Demigod Power</b>.</td></tr>
+<tr><td><b>Transcendence Realm</b></td><td>Defeat <b>THE GOD</b> of the Demigod Realm with 600,000 Fame and meet the Demigod condition.</td><td>Every monster gets the Transcendence Imprint (takes ×0.05 damage, deals ×5). Act bosses, Dimension bosses and Memory Monsters become Transcendent.</td></tr>
 </table>
-<p>When a game starts, the host picks the difficulty or realm. On the Season server, step 1 is the Season server itself (Season Points, ranking, participation rewards) and step 2 is the Demigod Realm. If the Transcendence conditions are not met, the game proceeds with the Demigod Realm instead.</p>
-
 <h2>The 13 Acts</h2>
-<p>Each Act ends with an Act boss. Killing it as a player hero sends the rewards to your start location (the warehouse). In the Demigod Realm, the first clear of each Act raises your saved Act progress and gives Fame.</p>
+<p>Each Act ends with an Act boss; rewards go to your start location. In the Demigod Realm the first clear of each Act raises your saved Act progress and gives 3,000 Fame.</p>
 <div data-widget="acts"></div>
-<p class="mut small">In-game Act names: 1 Ruler · 2 Elf Swordsman · 3 Elf Great Swordsman · 4 Royal Penguin · 5 Destroyer · 6 Black Knight Mou · 7 Sea Serpent · 8 Dark Mage Roan · 9 Chaos Dragon Bones · 10&amp;11 Corrupted Royal Palace · 12 Doryongi · 13 Cult Priestess Death Whisper.</p>
-<div class="note">In the Demigod Realm, the Act 13 boss and Dimension Boss 4 share the same entrance. Past Act 13, you get a choice dialog when you enter. Carrying the <span data-i="I1J4"></span> always sends you to Boss 13.</div>
-
+<div class="note">In the Demigod Realm, the Act 13 boss and Dimension Boss 4 share an entrance; past Act 13 you get a choice dialog. Carrying the <span data-i="I1J4"></span> always sends you to Boss 13.</div>
+<h2>Progress keys</h2>
+<p>Many entrances check a <b>progress key</b> in your <i>equip bag</i> (equippable storage), not your inventory: <b>Clear Seal → Dimension Connector → Orb → Talisman → Link Core · Genesis Talisman</b>. A later key also counts for earlier checks ("a Boss.7 Seal or higher"). Keep progress keys and Transcendence Seals in the equip slots. See <a href="#/guide/portals">Portals</a>.</p>
 <h2>Dimension Stability (Transcendence)</h2>
-<p>In the Transcendence Realm, killing monsters raises the <b>Dimension Stability</b> of the Act they belong to. Some monsters count toward the nearest boss entrance instead. At 100%, that Act's Transcendence boss entrance opens. Check it with <code>-stability</code>.</p>
-<p>The <span data-u="n1V0"></span> is opened with evolution materials, in the same order as in the Demigod Realm: Spirit → Spider → Risk → Beast → Super Heldra → Heldra.</p>
-
+<p>Killing monsters raises the Stability of their Act (some count toward the nearest boss entrance). At 100% the Act's Transcendence boss entrance opens. Check with <code>-stability</code>. The <span data-u="n1V0"></span> is opened with evolution materials in Demigod order: Spirit → Spider → Risk → Beast → Super Heldra → Heldra.</p>
 <h2>Fame</h2>
-<p>Fame (the "Lumber" resource) is the main progression gate. It is required for:</p>
-<ul>
-<li>job changes</li>
-<li>zone entrances (40k, 150k, 200k and 250k gates exist)</li>
-<li>receiving raid-boss rewards (40,000 to 450,000; see <a href="#/bosses">Bosses</a>)</li>
-<li>the Transcendence unlock (600,000)</li>
-</ul>
-<p>The in-game Fame guide (<code>-fame</code>) lists these sources:</p>
-<ul>
-<li>THE GOD [Transcendence]: +3,000</li>
-<li>Grandis: +1,000</li>
-<li>Transcendence Act boss: +500</li>
-<li>Memory Monster / Collapsed One: +300</li>
-<li>Field kills: 1 in 25 chance of +100 (+20% in a zone at 150% stability)</li>
-<li><code>-fameoath</code>: 5 Dimension Crystals for +1,000, up to 20 times per game</li>
-<li>Mythic Spirit Beast Friendship Ring: 50%</li>
-</ul>
-<p>Demigod Act clears also give Fame (+3,000 per first clear in the script).</p>
+<p>Fame (the Lumber resource) gates job changes, zone entrances (40k, 150k, 200k, 250k…), raid-boss rewards (40,000 – 450,000) and the Transcendence unlock (600,000). Every Fame source with the range it works in is on <a href="#/farm/fame">Fame sources</a>; the in-game <code>-fame</code> guide summarises the late-game ones (THE GOD [Transcendence] +3,000 · Grandis +1,000 · Transcendence Act boss +500 · Memory Monster +300 · <code>-fameoath</code> 5 Dimension Crystals → +1,000).</p>

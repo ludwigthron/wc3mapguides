@@ -1,37 +1,21 @@
 <h1>Stats, Damage &amp; Ranks</h1>
 <h2>Stat points</h2>
-<p>Invest stat points with chat commands. The <code>-all…</code> form puts all your points into that stat.</p>
 <table>
 <tr><th>Stat</th><th>Command</th><th>Effect</th></tr>
-<tr><td>Luck</td><td><code>-luck N</code> / <code>-allluck</code></td><td>Personal item drop rate and EXP; Tamer dimension-monster taming chance.</td></tr>
-<tr><td>Nimbleness</td><td><code>-nimble N</code> / <code>-allnimble</code></td><td>Blocks a fixed amount of damage, softens damage, and reduces the Trigger Damage you take.</td></tr>
-<tr><td>Power</td><td><code>-power N</code> / <code>-allpower</code></td><td>Increases Trigger Damage.</td></tr>
-<tr><td>Art</td><td><code>-art N</code> / <code>-allart</code></td><td>Better results when contracting, crafting and hatching Familiars.</td></tr>
+<tr><td>Luck</td><td><code>-luck N</code> / <code>-allluck</code></td><td>Personal drop rate and EXP; Tamer dimension-monster taming.</td></tr>
+<tr><td>Nimbleness</td><td><code>-nimble N</code> / <code>-allnimble</code></td><td>Blocks/softens damage, reduces Trigger Damage taken.</td></tr>
+<tr><td>Power</td><td><code>-power N</code> / <code>-allpower</code></td><td>Trigger Damage.</td></tr>
+<tr><td>Art</td><td><code>-art N</code> / <code>-allart</code></td><td>Familiar contract / crafting / hatching values.</td></tr>
 <tr><td>Toughness</td><td><code>-tough N</code> / <code>-alltough</code></td><td>Physical and magic Critical Damage.</td></tr>
 <tr><td>Might</td><td><code>-might N</code> / <code>-allmight</code></td><td>AGI Critical Damage.</td></tr>
 <tr><td>Vigor</td><td><code>-vigor N</code> / <code>-allvigor</code></td><td>Armor-ignoring Damage.</td></tr>
 <tr><td>Calm</td><td><code>-calm N</code> / <code>-allcalm</code></td><td>Pet Trigger Damage.</td></tr>
-<tr><td>Kindness</td><td><code>-kind N</code> / <code>-allkind</code></td><td>Reduces the Trigger Damage your pet takes.</td></tr>
+<tr><td>Kindness</td><td><code>-kind N</code> / <code>-allkind</code></td><td>Reduces Pet Trigger Damage taken.</td></tr>
 </table>
-<p>Use <code>-statinfo</code> to see your stats. The stat window has a <b>Reset</b> button, which needs a reset item bought with a Red or Gray Bean.</p>
-<p><b>Stat synergy (7.906):</b> every 5,000 points in <i>both</i> stats of a pair raises the synergy one tier, up to 10. Per tier:</p>
-<ul>
-<li>Explosion, Communion, Bond and Breakthrough: +5%</li>
-<li>Penetration and Swiftness: +3%</li>
-<li>Fortune and Foresight: scale with the tier</li>
-</ul>
-<p>Past 99% damage reduction from Nimbleness or Kindness, extra points feed a second reduction layer (up to 90%).</p>
-
-<h2>Trigger Damage</h2>
-<p>Most hero skills deal <b>Trigger Damage</b>. Many items, cards, ranks and familiars add a percentage to it or reduce the trigger damage you take. Open the <b>Damage Info</b> window (<code>-dmginfo</code>) to see every multiplier step currently applied to you. Training Dummies in the villages measure your trigger-damage DPS.</p>
-
+<p><b>Stat synergy:</b> every 5,000 points in <i>both</i> stats of a pair raises synergy one tier (max 10): Explosion, Communion, Bond, Breakthrough +5%; Penetration, Swiftness +3%; Fortune, Foresight scale. Past 99% reduction from Nimbleness/Kindness, extra points feed a second layer (up to 90%).</p>
+<h2>Base stats (STR / AGI / INT)</h2>
+<p>Separate from stat points, many monsters and items raise your hero's <b>base</b> STR/AGI/INT — each source only works while your base stat is inside its range, so you move up through areas as you grow. Full list: <a href="#/farm/stats">Base Stat sources</a>.</p>
+<h2>Trigger Damage &amp; Damage Info</h2>
+<p>Most skills deal Trigger Damage. Open <code>-dmginfo</code> (Damage Info) to see every multiplier step applied to you, both dealt and taken. Magic reduce from items lowers Piercing &amp; Agility damage taken. Training Dummies in villages measure DPS.</p>
 <h2>Ranks</h2>
-<p>Adventurer → Iron → Bronze → Silver → Gold → Platinum → Diamond → Master → Grand → Challenger → Legend → Myth → Joker → Crown → Titan → Celestial → Heavenly Being → Angel → Archangel.</p>
-<p>A higher rank gives:</p>
-<ul>
-<li>more Trigger Damage and less Trigger Damage taken</li>
-<li>a higher AFK-check level and a higher stat cap</li>
-<li>better Gold Bar merchant trades</li>
-<li>Gold Bars when you create a character (from Platinum)</li>
-</ul>
-<p><code>-rankaura</code> (Archangel) and <code>-rankwing</code> show rank cosmetics.</p>
+<p>Adventurer → Iron → Bronze → Silver → Gold → Platinum → Diamond → Master → Grand → Challenger → Legend → Myth → Joker → Crown → Titan → Celestial → Heavenly Being → Angel → Archangel. Higher rank: more Trigger Damage, less taken, higher AFK check level and stat cap, better Gold Bar trades, Gold Bars on new characters (Platinum+).</p>

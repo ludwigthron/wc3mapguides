@@ -1,0 +1,158 @@
+{
+  "_readme": "Editable rules. Change these when the map adds new systems or renames script functions. See README.md > 'When something breaks'.",
+  "class_names": {
+    "1": "Swordsman",
+    "2": "Fighter",
+    "3": "Knight",
+    "4": "Vampire",
+    "5": "Assassin",
+    "6": "Druid",
+    "7": "Priest",
+    "8": "Trapper",
+    "9": "Mage",
+    "10": "Dark Mage",
+    "11": "Mechanic",
+    "12": "Alchemist",
+    "13": "Demon",
+    "14": "Archer",
+    "15": "Spiritualist",
+    "16": "Special / Beast",
+    "17": "Puppeteer",
+    "18": "Insect Arts",
+    "19": "Sculptor",
+    "20": "Werewolf",
+    "21": "Tamer",
+    "22": "Alien",
+    "23": "Berserker",
+    "26": "Immortal",
+    "30": "Gun Manager",
+    "31": "Special",
+    "32": "Hamster",
+    "34": "Railgun",
+    "35": "Duelist",
+    "36": "Landscaper",
+    "38": "Necromancer",
+    "39": "Mercenary",
+    "40": "Gogeta",
+    "41": "Anime",
+    "42": "Royal Penguin",
+    "45": "Onmyoji",
+    "47": "Strange Student",
+    "48": "Anime (Special)",
+    "70": "Hell / World Boss",
+    "77": "Santa",
+    "100": "Pet / Familiar",
+    "200": "Act Boss Hero"
+  },
+  "digimon_class_range": [
+    101,
+    126
+  ],
+  "function_labels": {
+    "UseItemSpecialEvent__Actions": "Using an item (boxes, scrolls, events)",
+    "SettingPlayerRebirth___Actions": "Rebirth reward",
+    "SettingPlayerRebirth2___Actions": "Rebirth reward",
+    "SDE001__Actions": "Chest / guild quest reward",
+    "CDrop04__RaidBossItemCreate": "Raid / Dimension boss reward (sent to your start location)",
+    "PetQest0000___Actions": "Hidden NPC quest (attack the NPC with the right hero)",
+    "SettingSponsor___Actions": "Sponsor reward",
+    "ItemSellEvent006__Actions": "Item gamble / exchange shop",
+    "ItemSellEvent001__Actions": "Digimon shop / exchange",
+    "CDrop04__StebBossItemCreate": "Step boss reward",
+    "ALS___Actions": "Special event",
+    "PickAx000__RegisterPickax": "Mining (pickaxe)",
+    "BossZone7Defence___Actions": "Act 8 Defence reward",
+    "NewCharacterStr_CharAction": "New character starter items",
+    "Qest0000A___Actions": "Hidden hero job change (guild NPC)",
+    "Qest0000B___Actions": "Hidden hero job change (guild NPC)",
+    "TalkJobChange000___Actions": "Job change NPC (talk)",
+    "SHiddenJob1___Actions": "Hidden job change",
+    "SettingCharSkin___Actions": "Skin change (-skin)",
+    "SettingCharSkin2___Actions": "Skin change (-skin2)",
+    "SettingCharSkin3___Actions": "Skin change (-skin3)",
+    "SettingCharSkin4___Actions": "Skin change (-skin4)",
+    "Seal01__Actions": "Seal event",
+    "GSE__Actions": "Special event",
+    "ParaoDie__Actions": "Pharaoh dungeon boss",
+    "ParaoSubDie__Actions": "Pharaoh dungeon",
+    "SDE000__Actions": "Monster kill bonus",
+    "SpecialDeadEvent001__Actions": "Special monster kill bonus",
+    "SpecialDeadEvent002__Actions": "Boss kill gift (heroes within 1200)",
+    "IUE000__Actions": "Using an item",
+    "SAE000__Actions": "Attack / talk to NPC",
+    "V212_Kill": "Transcendence Realm field kill",
+    "V214_Oath": "-fameoath command",
+    "CDrop04_FAME_Act": "Boss kill Fame reward",
+    "HSE2__Actions": "Hell boss kill"
+  },
+  "act_boss_reward_function": "CDrop04__Act{n}BossItemCreate",
+  "act_count": 13,
+  "job_change_labels": {
+    "JobChange1000": "Level 1000 job change",
+    "JobChange2000": "Level 2000 job change",
+    "JobChange3000": "Level 3000 job change",
+    "JobChange4000": "Level 4000 job change",
+    "JobChange4500": "Level 4500 job change",
+    "JobChange5000": "Level 5000 job change",
+    "SoliderChange8000": "Level 8000 (4th) job change",
+    "BanGodChange8500": "Demigod awakening (Lv 8500)",
+    "BanGodChange9000": "Titan change (Lv 9000)"
+  },
+  "demigod_awakening": {
+    "items": [
+      "I0LO",
+      "I0LQ"
+    ],
+    "extra": [
+      "Demigod Power >= 100000",
+      "Season Points >= 5"
+    ]
+  },
+  "titan_change": {
+    "item": "I3KR",
+    "extra": [
+      "Demigod Power >= 170000",
+      "both origin SP skill books >= Lv 200",
+      "Season Points >= 5"
+    ]
+  },
+  "talk_quest_function_prefixes": [
+    "Qest",
+    "PetQest",
+    "SHidden"
+  ],
+  "boss_name_regex": "boss|\\[ ?(world|hell)|the god|grandis|raid",
+  "text_exclude_regex": "pswd|password|senha|cipher|KK_SAVE|cy\\.blob|cy\\.env|opaque-profile",
+  "command_ignore_regex": "^-(t[a-z0-9]+|pswd|devsp|ranktest|mongtest|fonttest|staffget|staffset|steleset|thandle|tmodel|bossfix|SD)|^(Omega|t)$",
+  "extra_landmarks": [
+    {
+      "name": "Guild Union",
+      "units": [
+        "n00O",
+        "n00P",
+        "n00Q",
+        "n00R",
+        "n00S",
+        "n00T",
+        "n00U",
+        "n00V",
+        "n02B",
+        "n02C",
+        "n043",
+        "n04D",
+        "n05O",
+        "n05T",
+        "n05U",
+        "n067"
+      ]
+    }
+  ],
+  "portal_words": {
+    "Don": "Dungeon",
+    "Biginer": "Beginner",
+    "Os": "Oz",
+    "Pvp": "PvP",
+    "Act(\\d+)": "Act \\1",
+    "Special Dungeon": "Special Dungeon"
+  }
+}
