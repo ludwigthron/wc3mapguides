@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Regenerate the Cyber RPG guide's data from a new map release.
 
-    python update.py --map "Cyber_RPG_7.907.w3x" --dev "Cyber_RPG_7.907_dev.w3x" --site ../site
+    python update.py --map "Cyber_RPG_7.907.w3x" --dev "Cyber_RPG_7.907_dev.w3x"
 
 See README.md for details."""
 import argparse
@@ -70,7 +70,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--map', required=True, help='release map (.w3x; a renamed .txt also works)')
     ap.add_argument('--dev', required=True, help='dev map or plain war3map.j with the readable (non-obfuscated) script')
-    ap.add_argument('--site', required=True, help='the guide site folder (contains index.html, js/, data/)')
+    ap.add_argument('--site', default=os.path.join(HERE, '..', 'cyber-rpg-guide'),
+                    help='the guide site folder (default: ../cyber-rpg-guide)')
     ap.add_argument('--dev-version', help='version label of the dev script, e.g. "7.907 F2" (auto-detected for map files)')
     ap.add_argument('--releases', help="folder with the port's release notes (*.md) for the changelog page")
     ap.add_argument('--report', default='update_report.md', help='where to write the report (default: ./update_report.md)')
