@@ -2,9 +2,17 @@
 'use strict';
 const $ = (s, r = document) => r.querySelector(s);
 const main = () => $('#app');
-const cache = {};
+const BUILD = (/[?&]v=([^&]+)/.exec((document.currentScript || {}).src || '') || [])[1] || String(Date.now());
+const DATA_FILES = ['items', 'units', 'abils', 'misc', 'boxes', 'gains', 'portals', 'towns', 'texts', 'changelog', 'build_info'];
+const cache = {}, missing = new Set();
+function showMissing() {
+  let b = document.getElementById('missing');
+  if (!b) { b = document.createElement('div'); b.id = 'missing'; b.className = 'warn'; b.style.margin = '10px auto'; b.style.maxWidth = '1400px'; document.querySelector('header').after(b); }
+  b.innerHTML = `<b>Some data files could not be loaded:</b> ${[...missing].map(f => `<code>data/${f}.json</code>`).join(' ')}<br>The upload to GitHub is probably incomplete. Open the <a href="#/check">Site check</a> page for details.`;
+}
 function load(n) {
-  if (!cache[n]) cache[n] = fetch('data/' + n + '.json').then(r => r.ok ? r.json() : []).catch(() => []);
+  if (!cache[n]) cache[n] = fetch('data/' + n + '.json?v=' + BUILD).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .catch(() => { missing.add(n); showMissing(); return n === 'misc' || n === 'build_info' ? {} : []; });
   return cache[n];
 }
 const idx = {};
@@ -452,6 +460,26 @@ R.changelog = async () => {
   setTitle('Changelog');
   const rel = await load('changelog');
   main().innerHTML = `<h1>Changelog</h1><p class="mut">Release notes of the English port (newest first). Notes are available up to 7.906 F13.</p>${rel.map((r, k) => `<details ${k === 0 ? 'open' : ''} class="card" style="margin:10px 0"><summary><b>${esc(r.v)}</b> <span class="mut">${esc(r.d)}</span></summary><div class="guide">${r.h}</div></details>`).join('')}`;
+};
+R.check = async () => {
+  setTitle('Site check');
+  main().innerHTML = '<h1>Site check</h1><p class="mut">Checking files…</p>';
+  const head = async u => { try { const r = await fetch(u + (u.includes('?') ? '&' : '?') + 'v=' + BUILD, { cache: 'no-store' }); return r.ok; } catch { return false; } };
+  const rows = [];
+  for (const f of DATA_FILES) rows.push([`data/${f}.json`, await head(`data/${f}.json`)]);
+  for (const f of ['css/style.css', 'js/app.js', 'js/guides.js', 'img/minimap.webp', 'img/noicon.svg']) rows.push([f, await head(f)]);
+  for (const g of GUIDES) rows.push([`guide/${g.s}.html`, await head(`guide/${g.s}.html`)]);
+  let iconOk = 0, iconBad = [], icons = [];
+  try { icons = Object.values(await (await fetch('data/iconmap.json?v=' + BUILD)).json()); } catch { }
+  const sample = icons.filter((_, i) => i % Math.max(1, Math.floor(icons.length / 60)) === 0).slice(0, 60);
+  for (const ic of sample) (await head(`icons/${ic}.webp`)) ? iconOk++ : iconBad.push(ic);
+  const info = await fetch('data/build_info.json?v=' + BUILD, { cache: 'no-store' }).then(r => r.json()).catch(() => null);
+  const bad = rows.filter(r => !r[1]);
+  main().innerHTML = `<h1>Site check</h1>
+   <div class="${bad.length || iconBad.length ? 'warn' : 'note'}">${bad.length || iconBad.length ? `<b>${bad.length} file(s) missing${iconBad.length ? ` and ${iconBad.length} of ${sample.length} sampled icons missing` : ''}.</b> Upload the missing files (see the guide README) and reload.` : '<b>All checked files are present.</b> If something still looks old, hard-refresh with Ctrl+F5.'}</div>
+   <div class="kv" style="max-width:600px;margin:12px 0"><b>Data version</b><span>${info ? esc(info.version) + ' (script ' + esc(info.dev_version) + ')' : '<span style="color:#ff6b6b">build_info.json missing</span>'}</span><b>Built</b><span>${info ? esc(info.built) : '—'}</span><b>Toolkit</b><span>${info ? esc(info.toolkit) : '—'}</span><b>Page code</b><span>${esc(BUILD)}</span><b>Icons sampled</b><span>${iconOk} / ${sample.length} found</span></div>
+   <table><thead><tr><th>File</th><th>Status</th></tr></thead><tbody>${rows.map(r => `<tr><td><code>${r[0]}</code></td><td>${r[1] ? '<span style="color:#56e39f">OK</span>' : '<b style="color:#ff6b6b">MISSING</b>'}</td></tr>`).join('')}
+   ${iconBad.slice(0, 20).map(i => `<tr><td><code>icons/${i}.webp</code></td><td><b style="color:#ff6b6b">MISSING</b></td></tr>`).join('')}</tbody></table>`;
 };
 R.search = async () => {
   const q = (qs().get('q') || '').trim().toLowerCase();

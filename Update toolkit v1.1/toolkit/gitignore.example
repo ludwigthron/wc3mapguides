@@ -1,6 +1,0 @@
-# Copy to the repo root as .gitignore
-maps/
-*.w3x
-*.w3m
-toolkit/update_report.md
-__pycache__/

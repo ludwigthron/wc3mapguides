@@ -47,6 +47,11 @@ def sync_site(template, site, refresh_guides=False):
         if os.path.exists(src):
             os.makedirs(os.path.dirname(dst), exist_ok=True)
             shutil.copyfile(src, dst)
+    idx = os.path.join(site, 'index.html')
+    if os.path.exists(idx):
+        import time
+        s = open(idx, encoding='utf-8').read()
+        open(idx, 'w', encoding='utf-8').write(re.sub(r'\?v=[^"]*"', '?v=' + time.strftime('%Y%m%d%H%M%S') + '"', s.replace('__BUILD__', 'x')))
     gdir = os.path.join(template, 'guide')
     for f in sorted(os.listdir(gdir)):
         dst = os.path.join(site, 'guide', f)
